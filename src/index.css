@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-petrol-950: #072c3c;
+  --color-petrol-900: #093a4f;
+  --color-petrol-800: #0b4f6c;
+  --color-petrol-700: #0f6285;
+  --color-petrol-600: #167ca5;
+  --color-petrol-100: #e2eff5;
+  --color-petrol-50: #f0f6f9;
+
+  --color-turquoise-700: #0b7a75;
+  --color-turquoise-600: #0e9f9a;
+  --color-turquoise-500: #14b8a6;
+  --color-turquoise-100: #def5f3;
+  --color-turquoise-50: #effaf9;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    direction: rtl;
+    background-color: #f4f7f8;
+    color: #0f242b;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd6db;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9fb2ba;
+}
+
+/* Print optimization for Reports page */
+@media print {
+  aside,
+  header,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}

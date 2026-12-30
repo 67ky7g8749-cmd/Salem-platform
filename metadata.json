@@ -1,0 +1,6 @@
+{
+  "name": "SALEM — سالم",
+  "description": "منصة ذكية لدعم الأطفال ذوي الإعاقة وتحسين جاهزية البيئة المدرسية عبر تحليل الاحتياجات، متابعة العوائق، وأدوات التعلم والتواصل الشامل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
